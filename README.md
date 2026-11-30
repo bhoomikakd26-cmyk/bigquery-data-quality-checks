@@ -54,7 +54,7 @@ Key findings:
 - No-show rate: 22.02%
 - Average appointment fee: ₹635.71
 - Average patient travel distance: 9.50 km
-- Potential high-fee outliers: 3
+- Potential high-fee outliers identified using the IQR method: 3 (flagged for review, not automatically treated as errors)
 - Potential high-distance outliers: 0
 
 ## Repository Structure
